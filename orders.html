@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내 주문 | 마당서점</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script>
+  <script src="./config.js" defer></script><script src="./orders.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header"><div class="header-inner container">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">冊</span><span><small>책으로 여는 새로운 일상</small>마당서점</span></a>
+    <nav class="header-actions" aria-label="주요 메뉴"><a class="nav-link" href="./index.html">도서 둘러보기</a><a id="orders-login" class="nav-link" href="./index.html#login">로그인</a><span id="orders-email" class="current-email" hidden></span><button id="orders-logout" class="nav-button" type="button" hidden>로그아웃</button></nav>
+  </div></header>
+  <main id="main" class="container orders-page">
+    <a class="back-link" href="./index.html">← 서점으로 돌아가기</a>
+    <div class="section-heading"><div><p class="eyebrow">MY ORDERS</p><h1>내 주문</h1></div><button id="refresh-orders" type="button" hidden>새로고침</button></div>
+    <p class="helper">수업용 모의 구매 내역입니다. 실제 결제와 배송은 없습니다.</p>
+    <p id="orders-feedback" class="auth-feedback" role="status" aria-live="polite"></p>
+    <p id="orders-status" class="state-panel" role="status" aria-live="polite">로그인 상태를 확인하는 중입니다.</p>
+    <div id="orders-list" class="orders-grid" aria-busy="false" hidden></div>
+  </main>
+  <footer><div class="container footer-inner"><strong>마당서점</strong><small>실제 결제·배송 없이 모의 구매만 진행됩니다.</small></div></footer>
+</body>
+</html>
